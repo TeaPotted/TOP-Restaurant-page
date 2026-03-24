@@ -102,3 +102,53 @@ footer a:hover {
   text-decoration: underline;
   border: 3px solid goldenrod;
 }
+
+/* home stylesheet */
+
+.desc {
+  font-size: 1.47em;
+  max-width: 720px;
+  margin-bottom: 50px;
+  text-align: center;
+}
+
+.container.home {
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+  margin-bottom: 30px;
+}
+
+.container.home > * {
+  padding: 0 30px;
+  border: 2px solid lightgray;
+  border-radius: 10px;
+  padding: 50px 100px;
+  position: relative;
+  box-shadow: 0 7px 2px -2px rgb(231, 229, 229);
+}
+
+.container.home h3 {
+  font-size: 35px;
+  font-weight: lighter;
+  margin-bottom: 10px;
+}
+
+.hours-open div, .location p {
+  justify-self: end;
+  font-size: 23px;
+  display: grid;
+  gap: 10px;
+}
+
+.hours-open img, .location img {
+  width: 75px;
+  position: absolute;
+  top: -25px;
+  left: -30px;
+}
+
+.hours-open img {
+  top: -30px;
+  width: 85px;
+}
