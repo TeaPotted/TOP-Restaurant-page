@@ -12,3 +12,6 @@ document.getElementById("menu").addEventListener("click", displayMenu);
 
 // when #contact button is clicked, call displayContact()
 document.getElementById("contact").addEventListener("click", displayContact);
+
+// call displayHome() initially
+displayHome();
